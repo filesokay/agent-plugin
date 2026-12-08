@@ -3,6 +3,6 @@
   "name": "filesokay",
   "displayName": "FilesOkay",
   "description": "Run FilesOkay file operations, such as video compression, from your AI coding agent.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.svg"
 }
