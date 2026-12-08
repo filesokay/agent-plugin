@@ -1,0 +1,21 @@
+{
+  "name": "filesokay",
+  "displayName": "FilesOkay",
+  "version": "1.0.0",
+  "description": "Run FilesOkay file operations, such as video compression, from your AI coding agent.",
+  "author": {
+    "name": "FilesOkay",
+    "url": "https://filesokay.com/en"
+  },
+  "homepage": "https://filesokay.com/en",
+  "repository": "https://github.com/filesokay/agent-plugin",
+  "license": "MIT",
+  "keywords": ["filesokay", "mcp", "files", "video", "compression"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": {
+    "filesokay": {
+      "url": "https://mcp.filesokay.com"
+    }
+  }
+}
