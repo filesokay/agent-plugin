@@ -1,0 +1,10 @@
+{
+  "name": "filesokay",
+  "version": "1.0.0",
+  "description": "Run FilesOkay file operations, such as video compression, from your AI coding agent.",
+  "mcpServers": {
+    "filesokay": {
+      "httpUrl": "https://mcp.filesokay.com"
+    }
+  }
+}
